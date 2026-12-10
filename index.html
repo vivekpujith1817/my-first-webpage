@@ -1,10 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Webpage</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Vivek - Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            margin: 0;
+            color: #0056b3;
+            font-size: 2.5em;
+        }
+        .university {
+            font-size: 1.2em;
+            color: #666;
+            margin-top: 5px;
+            font-weight: 500;
+        }
+        h2 {
+            color: #333;
+            border-left: 4px solid #0056b3;
+            padding-left: 10px;
+            margin-top: 30px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .skill-card {
+            background: #eef2f7;
+            padding: 12px;
+            text-align: center;
+            border-radius: 6px;
+            font-weight: bold;
+            color: #444;
+            border: 1px solid #d0d7de;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello Sir!</h1>
-    <p>This is my project.</p>
+
+    <div class="container">
+        <header>
+            <h1>M. Vivek</h1>
+            <div class="university">VIT-AP University</div>
+            <p>Student & Aspiring Web Developer</p>
+        </header>
+
+        <section>
+            <h2>About Me</h2>
+            <p>Hello! I am a student at VIT-AP University, passionate about software engineering and developing clean, responsive user interfaces for web applications.</p>
+        </section>
+
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">Git & GitHub</div>
+                <div class="skill-card">Java / Python</div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 M. Vivek. Tracked with Git.</p>
+        </footer>
+    </div>
+
 </body>
 </html>
